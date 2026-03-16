@@ -1,7 +1,9 @@
+/* deskstop view */ 
+
 * {
     margin: 0;
     font-family: Arial;
-    border: border-box;
+    box-sizing: border-box;
 }
 
 .navbar {
@@ -179,10 +181,10 @@ span {
     flex-wrap: wrap;
     justify-content: space-evenly;
     background-color: #e2e7e6;
+
 }
 
 .box {
-   /* border: 2px solid black; */
     height: 400px;
     width: 23%;
     background-color: white;
@@ -213,6 +215,7 @@ span {
 
 footer {
     margin-top: 15px;
+    
 }
 
 .foot-panel1 {
@@ -271,9 +274,7 @@ ul a {
     height: 80px;
     font-size: 0.7rem;
     text-align: center;
-    /*display: flex;
-    justify-content: center;
-    align-items: center;*/
+    
 }
 
 
@@ -284,4 +285,350 @@ padding-top: 25px;
 .copyright {
     padding-top: 5px;
 }
+
+
+
+
+
+/* .......Mobile responsive.......*/
+
+@media (max-width:600px){
+    *{
+        box-sizing: border-box;
+        padding: 0;
+        margin: 0;
+    }
     
+    .navbar{
+       display: flex;
+       flex-direction: row;
+       align-items: row;
+       justify-content: space-evenly;
+       height:auto;
+       flex-wrap: wrap;
+       width:100%
+    }
+
+    .nav-items{
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+        width: 100%;
+        height: auto;
+    }
+
+    .nav-logo border{
+       margin-bottom: 10px;
+       
+    }
+
+    .nav-search{
+        width: 90%;
+        margin: 10px 0;
+    }
+
+    .panel{
+        display: flex;
+       flex-direction: row;
+       align-items: row;
+       justify-content: space-evenly;
+       height:auto;
+       flex-wrap: wrap;
+        
+    }
+
+     .panel-ops{
+        display: flex;
+        flex-wrap: wrap;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-evenly;
+    }
+
+    .panel-deals{
+        align-items: center;
+        justify-content: center;
+        margin-top: 8px;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-evenly;
+    }
+
+    .panel-all {
+        align-items: left;
+        justify-content: left;
+        margin-top: 8px;
+        display: flex;
+    }
+
+   
+
+    .hero-section{
+        height: 150px;
+    }
+
+    .hero-msg{
+        width: 95%;
+        height: auto;
+        font-size: 0.7rem;
+        padding: 6px;
+        margin-bottom: 12px;
+        text-align: center;
+    }
+
+    .box{
+        width: 90%;
+        height: 300px;
+        margin: 8px auto;
+        padding: 15px 0;
+    }
+
+    .box-img{
+        height: 200px;
+        margin: 8px 0;
+    }
+
+    .box-content{
+        margin: 0 8px;
+    }
+
+    .box-content h2{
+        font-size: 0.85rem;
+    }
+
+    .box-content p{
+        font-size: 0.75rem;
+    }
+
+    .foot-panel1{
+        height: 40px;
+        font-size: 0.7rem;
+    }
+
+    .foot-panel2{
+        height: auto;
+        flex-direction: column;
+        text-align: center;
+        padding: 12px 8px;
+
+
+    }
+
+    ul{
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    ul p{
+        font-size: 0.8rem;
+        margin-bottom: 8px;
+    }
+
+    ul a{
+        font-size: 0.7rem;
+        margin-top: 5px;
+    }
+
+    .foot-panel3{
+        height: 55px;
+    }
+
+    .foot-panel3 .logo{
+        height: 32px;
+        width: 65px;
+    }
+
+    .foot-panel4{
+        height: auto;
+        padding: 10px 6px;
+        font-size: 0.65rem;
+    }
+
+    .pages{
+        padding-top: 10px;
+        margin-bottom: 8px;
+    }
+
+    .pages a{
+        display: inline-block;
+        margin-right: 6px;
+        margin-bottom: 4px;
+        font-size: 0.6rem;
+    }
+
+    .copyright{
+        padding-top: 8px;
+        font-size: 0.6rem;
+    }  
+}
+
+
+/* Tablet Responsive - 2 rows */
+
+@media screen and (min-width: 768px) and (max-width: 1024px){  
+
+    .navbar{
+        height: auto;
+        flex-wrap: wrap;
+        padding: 10px 5px;
+    }
+
+    .nav-logo border{
+        height: 40px;
+        width: 80px;
+        flex-basis: 25%;
+    }
+
+    .nav-address border{
+        flex-basis: 25%;
+        display:flex;
+    }
+
+    .add-first{
+        font-size: 0.85rem;
+        
+    }
+
+    .add-second{
+        font-size: 0.85rem;
+    }
+
+    .nav-search{
+        width: 100%;
+        flex-basis: 100%;
+        height: 35px;
+        margin: 5px 0;
+    }
+
+    .search-input,
+    .search-select{
+        font-size: 0.9rem;
+    }
+
+    .nav-signin border{
+        flex-basis: 20%;
+        font-size: 0.75rem;
+    }
+    
+    .nav-return border{
+        flex-basis: 20%;
+        font-size: 0.75rem;
+    }
+
+        .nav-cart border{
+            flex-basis: 10%;
+            font-size: 0.7rem;
+        }
+    
+        .nav-cart i{
+            font-size: 22px;
+        }
+
+        .panel{
+            height: 35px;
+        }
+
+        .panel-ops p{
+            margin-left: 8px;
+            font-size: 0.75rem;
+        }
+
+        .panel-deals{
+            font-size: 0.8rem;
+        }
+
+        .hero-section{
+            height: 250px;
+        }
+
+        .hero-msg{
+            width: 90%;
+            height: 45px;
+            font-size: 0.8rem;
+            margin-bottom: 20px;
+        }
+
+        .box{
+            width: 45%;
+            height: 350px;
+            margin: 10px 2.5%;
+        }
+
+        .box-img{
+            height: 250px;
+        }
+
+        .box-content h2{
+            font-size: 0.95rem;
+        }
+
+        .box-content p{
+            font-size: 0.85rem; 
+        }
+
+        .foot-panel2{
+            height: auto;
+            flex-wrap: wrap;
+            padding: 10px 5px;
+            text-align: center;
+            justify-content: center;
+        }
+
+        ul{
+            width: 45%;
+            margin: 15px 2.5%;
+        }
+
+        ul p{
+            font-size: 0.9rem;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+
+        ul a{
+            font-size: 0.8rem;
+            margin-top: 8px;
+        }
+
+        .foot-panel3{
+            height: 60px;
+        }
+
+        .foot-panel3 .logo{
+            height: 40px;
+            width: 85px;
+        }
+
+        .foot-panel4{
+            height: auto;
+            padding: 15px;
+            font-size: 0.75rem;
+        }
+
+        .pages{
+            padding-top: 15px;
+            margin-bottom: 10px;
+        }
+
+        .copyright{
+            padding-top: 10px;
+        }
+
+    }
+
+
+
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
